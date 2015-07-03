@@ -1,0 +1,1 @@
+[Plano de Gerência de Configuração](https://docs.google.com/a/weslleyaraujo.com/document/d/1HWc6IldIWGDOqmLkEDJGGLFZFEUQULFeSg__NeisYBY/edit?usp=sharing)

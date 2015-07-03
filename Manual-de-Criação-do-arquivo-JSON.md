@@ -1,0 +1,1 @@
+Clique aqui: [Manual de criação](https://docs.google.com/document/d/18ORchNL8ihNKER9qqnypxeEFSYIQ8bEEnGLPceFvNm8/edit?usp=sharing)

@@ -1,0 +1,1 @@
+Requisitos levantados de acordo com o primeiro encontro com o cliente.
